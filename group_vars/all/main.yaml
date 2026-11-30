@@ -8,14 +8,22 @@
 # rabbitmq_user: "{{vault_rabbitmq_user}}"
 mongodb_host: mongodb-{{ env }}.pradeepverse.online
 redis_host: redis-{{ env }}.pradeepverse.online
-catalogue_host: catalogue-{{ env }}.pradeepverse.online
+catalogue_host: catalogue.backend-alb-{{ env }}.pradeepverse.online
 mysql_host: mysql-{{ env }}.pradeepverse.online
 rabbitmq_host: rabbitmq-{{ env }}.pradeepverse.online
-user_host: user-{{ env }}.pradeepverse.online
-cart_host: cart-{{ env }}.pradeepverse.online
-shipping_host: shipping-{{ env }}.pradeepverse.online
-payment_host: payment-{{ env }}.pradeepverse.online
+user_host: user.backend-alb-{{ env }}.pradeepverse.online
+cart_host: cart.backend-alb-{{ env }}.pradeepverse.online
+shipping_host: shipping.backend-alb-{{ env }}.pradeepverse.online
+payment_host: payment.backend-alb-{{ env }}.pradeepverse.online
 frontend_host: frontend-{{ env }}.pradeepverse.online
+
+domain: pradeepverse.online
+
+mysql_root_password: RoboShop@1
+rabbitmq_user: roboshop
+rabbitmq_password:  roboshop123
+shipping_user: shipping
+shipping_password: RoboShop@1
 
 # shipping_user: "{{vault_shipping_user}}"
 # shipping_password: "{{vault_shipping_password}}"
