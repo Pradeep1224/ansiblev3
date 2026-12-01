@@ -15,7 +15,7 @@ user_host: user.backend-alb-{{ env }}.pradeepverse.online
 cart_host: cart.backend-alb-{{ env }}.pradeepverse.online
 shipping_host: shipping.backend-alb-{{ env }}.pradeepverse.online
 payment_host: payment.backend-alb-{{ env }}.pradeepverse.online
-frontend_host: frontend-{{ env }}.pradeepverse.online
+# frontend_host: frontend-{{ env }}.pradeepverse.online
 
 domain: pradeepverse.online
 
